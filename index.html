@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aether Shell</title>
+  <style>
+    :root {
+      --bg-color: #1e1e2f;
+      --text-color: #f5f5f5;
+      --accent-color: #88c9a1;
+      --font: system-ui, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--text-color);
+      background-color: var(--bg-color);
+      line-height: 1.6;
+      padding: 2rem;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .posture {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-bottom: 2rem;
+    }
+
+    form {
+      margin-bottom: 2rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    input[type="email"] {
+      width: 100%;
+      padding: 0.75rem;
+      border: none;
+      border-radius: 4px;
+      background: #2a2a3e;
+      color: var(--text-color);
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: var(--accent-color);
+      color: var(--bg-color);
+      border: none;
+      padding: 0.75rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background-color: #74b28e;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+    <h1>Own your tools. Own your time.</h1>
+    <p>Rented tools serve the landlord, not the tenant. The cost isn't just the subscription — it's your data training someone else's model, your workflows locked inside someone else's platform, your access at someone else's discretion. Local. Portable. Answers to you, not to an ad network. There's another way to build this.</p>
+    <p class="posture">Aether Shell is being built. Not ready yet. Working on it.</p>
+    <p>If this resonates, leave an email. You'll hear when there's something real to show.</p>
+    <!-- TODO: wire up email handler -->
+    <form action="#">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <button type="submit">Follow along</button>
+    </form>
+    </section>
+  </main>
+  <footer>Aether Shell · 2026</footer>
+</body>
+</html>
